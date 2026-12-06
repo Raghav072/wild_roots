@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore biodiversity, discover threatened species, and learn practical ways to protect nature.">
+  <title>WildRoots | Explore Biodiversity</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="WildRoots home">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span>WildRoots</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="menu-icon" aria-hidden="true">☰</span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#plants">Plants</a>
+      <a href="#animals">Animals</a>
+      <a href="#habitats">Habitats</a>
+      <a href="#at-risk">Species at Risk</a>
+      <a href="#conservation">Take Action</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">A living planet. Countless connections.</p>
+        <h1 id="hero-title">Discover the <em>wild</em> in our world.</h1>
+        <p class="hero-intro">Biodiversity is the variety of life on Earth—from forests and grasslands to the smallest fungi and the largest mammals. Every species has a role in the web of life, and every one is worth protecting.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#at-risk">Explore species at risk <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#conservation">How you can help</a>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a green forest canopy, hills, and a winding river">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="tree tree-one"><i></i><b></b></div><div class="tree tree-two"><i></i><b></b></div>
+        <div class="river"></div>
+        <span class="art-caption">Nature thrives through connection.</span>
+      </div>
+      <a class="scroll-cue" href="#explore">Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="intro-section section-wrap" id="explore">
+      <div class="section-kicker">01 / The big picture</div>
+      <div class="intro-grid">
+        <h2>Life is more connected<br>than it looks.</h2>
+        <div>
+          <p class="large-copy">Healthy ecosystems give us clean air, fresh water, food, medicine, and protection from climate extremes.</p>
+          <p>Plants, animals, fungi, and microorganisms interact in intricate ways. When one part of an ecosystem is lost, the effects can ripple through the whole system. Exploring biodiversity is the first step toward caring for it.</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card" id="plants">
+          <span class="topic-number">01</span><span class="topic-icon" aria-hidden="true">🌿</span>
+          <h3>Plants</h3><p>From towering trees to tiny mosses, plants create habitats, store carbon, and support food webs.</p>
+          <a href="#at-risk" class="inline-link">Explore plant species →</a>
+        </article>
+        <article class="topic-card" id="animals">
+          <span class="topic-number">02</span><span class="topic-icon" aria-hidden="true">🦋</span>
+          <h3>Animals</h3><p>Animals pollinate flowers, disperse seeds, balance populations, and keep ecosystems moving.</p>
+          <a href="#at-risk" class="inline-link">Explore animal species →</a>
+        </article>
+        <article class="topic-card" id="habitats">
+          <span class="topic-number">03</span><span class="topic-icon" aria-hidden="true">🏞️</span>
+          <h3>Habitats</h3><p>Forests, wetlands, oceans, deserts, and grasslands each shelter distinctive communities of life.</p>
+          <a href="#at-risk" class="inline-link">Browse by habitat →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="risk-section" id="at-risk">
+      <div class="section-wrap">
+        <div class="risk-heading">
+          <div><div class="section-kicker light-kicker">02 / A closer look</div><h2>Species at risk</h2></div>
+          <p>Meet a few remarkable species facing serious conservation challenges. Learn what threatens them—and why their future matters.</p>
+        </div>
+
+        <div class="filters" aria-label="Filter species">
+          <div class="filter-field"><label for="group-filter">Group</label><select id="group-filter"><option value="all">All groups</option><option value="animal">Animals</option><option value="plant">Plants</option></select></div>
+          <div class="filter-field"><label for="habitat-filter">Habitat</label><select id="habitat-filter"><option value="all">All habitats</option><option value="forest">Forest</option><option value="grassland">Grassland</option><option value="wetland">Wetland</option><option value="marine">Marine</option><option value="mountain">Mountain</option></select></div>
+          <div class="filter-field"><label for="risk-filter">Risk level</label><select id="risk-filter"><option value="all">All categories</option><option value="critically-endangered">Critically Endangered</option><option value="endangered">Endangered</option><option value="vulnerable">Vulnerable</option></select></div>
+          <button class="reset-button" id="reset-filters" type="button">Reset filters</button>
+        </div>
+        <p class="results-count" id="results-count" aria-live="polite">Showing all species</p>
+        <div class="species-grid" id="species-grid">
+          <article class="species-card" data-group="animal" data-habitat="grassland" data-risk="critically-endangered">
+            <div class="species-visual saola" role="img" aria-label="Illustrated silhouette of a saola among forest leaves"><span>🦌</span><small>RARE MOUNTAIN MAMMAL</small></div>
+            <div class="species-info"><div class="species-meta"><span>Animal · Grassland / forest edge</span><span class="status status-critical">Critically Endangered</span></div><h3>Saola</h3><p class="scientific">Pseudoryx nghetinhensis</p><p>Found in the Annamite Range of Laos and Vietnam. It is threatened mainly by snaring and habitat loss.</p><div class="card-footer"><span><b>Habitat</b> Annamite forests</span><span><b>Main threat</b> Wire snares</span></div><a class="source-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></div>
+          </article>
+          <article class="species-card" data-group="animal" data-habitat="marine" data-risk="critically-endangered">
+            <div class="species-visual vaquita" role="img" aria-label="Illustrated blue sea with a small porpoise silhouette"><span>🐬</span><small>WORLD'S SMALLEST PORPOISE</small></div>
+            <div class="species-info"><div class="species-meta"><span>Animal · Marine</span><span class="status status-critical">Critically Endangered</span></div><h3>Vaquita</h3><p class="scientific">Phocoena sinus</p><p>Lives only in Mexico's northern Gulf of California. Bycatch in illegal gillnets is its primary threat.</p><div class="card-footer"><span><b>Habitat</b> Shallow coastal sea</span><span><b>Main threat</b> Gillnets</span></div><a class="source-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></div>
+          </article>
+          <article class="species-card" data-group="animal" data-habitat="forest" data-risk="endangered">
+            <div class="species-visual orangutan" role="img" aria-label="Illustrated orange orangutan sitting in a leafy tree"><span>🦧</span><small>FOREST CANOPY DWELLER</small></div>
+            <div class="species-info"><div class="species-meta"><span>Animal · Forest</span><span class="status status-endangered">Endangered</span></div><h3>Bornean orangutan</h3><p class="scientific">Pongo pygmaeus</p><p>Native to Borneo's tropical forests. Deforestation, habitat fragmentation, and hunting threaten the species.</p><div class="card-footer"><span><b>Habitat</b> Tropical rainforest</span><span><b>Main threat</b> Forest loss</span></div><a class="source-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></div>
+          </article>
+          <article class="species-card" data-group="animal" data-habitat="wetland" data-risk="endangered">
+            <div class="species-visual turtle" role="img" aria-label="Illustrated turtle in a freshwater wetland"><span>🐢</span><small>FRESHWATER TURTLE</small></div>
+            <div class="species-info"><div class="species-meta"><span>Animal · Wetland</span><span class="status status-endangered">Endangered</span></div><h3>Green turtle</h3><p class="scientific">Chelonia mydas</p><p>A migratory marine turtle that uses beaches and coastal waters. Fisheries bycatch, coastal development, and pollution are major threats.</p><div class="card-footer"><span><b>Habitat</b> Coastal waters</span><span><b>Main threat</b> Bycatch</span></div><a class="source-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></div>
+          </article>
+          <article class="species-card" data-group="plant" data-habitat="forest" data-risk="critically-endangered">
+            <div class="species-visual wood-cycad" role="img" aria-label="Illustration of a cycad plant with a crown of long green leaves"><span>🌴</span><small>ANCIENT SEED PLANT</small></div>
+            <div class="species-info"><div class="species-meta"><span>Plant · Forest</span><span class="status status-critical">Critically Endangered</span></div><h3>Wood's cycad</h3><p class="scientific">Encephalartos woodii</p><p>Known only from cultivated male specimens; no wild individuals are known. Its story highlights the importance of conserving plants and genetic diversity.</p><div class="card-footer"><span><b>Habitat</b> Coastal forest (historic)</span><span><b>Main threat</b> Collection / rarity</span></div><a class="source-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></div>
+          </article>
+          <article class="species-card" data-group="plant" data-habitat="mountain" data-risk="endangered">
+            <div class="species-visual orchid" role="img" aria-label="Illustration of a pink slipper orchid flower"><span>🌸</span><small>WILD ORCHID</small></div>
+            <div class="species-info"><div class="species-meta"><span>Plant · Mountain</span><span class="status status-endangered">Endangered</span></div><h3>Lady's-slipper orchid</h3><p class="scientific">Cypripedium calceolus</p><p>A European orchid associated with woodland and open scrub. Habitat change and illegal collection threaten some populations.</p><div class="card-footer"><span><b>Habitat</b> Woodland / scrub</span><span><b>Main threat</b> Collection</span></div><a class="source-link" href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></div>
+          </article>
+        </div>
+        <p class="no-results" id="no-results" hidden>No species match those filters. Try another combination.</p>
+        <p class="data-note"><strong>About these examples:</strong> Species and threat summaries are educational snapshots, not live population estimates. Risk labels shown here are illustrative and should be checked against the latest assessment before reuse. The IUCN Red List is the reference point for global conservation assessments; follow each species' current assessment for authoritative status and date.</p>
+      </div>
+    </section>
+
+    <section class="conservation-section section-wrap" id="conservation">
+      <div class="section-kicker">03 / Make a difference</div>
+      <div class="action-heading"><h2>Small choices.<br><em>Wilder futures.</em></h2><p>Conservation is not only the work of scientists and governments. Everyday decisions can support healthier ecosystems and the people protecting them.</p></div>
+      <div class="action-grid">
+        <article><span>01</span><h3>Choose thoughtfully</h3><p>Buy responsibly sourced products, avoid wildlife products, and reduce single-use plastics.</p></article>
+        <article><span>02</span><h3>Give nature room</h3><p>Plant native species, avoid pesticides where possible, and make outdoor spaces welcoming to wildlife.</p></article>
+        <article><span>03</span><h3>Support local work</h3><p>Volunteer with trusted conservation groups, join habitat restoration, or support credible projects.</p></article>
+        <article><span>04</span><h3>Learn and share</h3><p>Check reliable sources, share accurate information, and speak up for nature-friendly decisions.</p></article>
+      </div>
+      <div class="closing-banner"><div><p class="eyebrow">The future is a shared habitat</p><h2>Protect the places<br>that keep us alive.</h2></div><a class="button button-light" href="https://www.iucn.org/" target="_blank" rel="noopener noreferrer">Discover conservation work ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✿</span><span>WildRoots</span></a>
+    <p>Explore with curiosity. Protect with care.</p>
+    <p class="footer-small">Educational demo · Species status can change as new assessments are published.</p>
+    <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a>
+  </footer>
+</body>
+</html>
